@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3.3% | 2.7–4.5% | 2.6–4.7% | 2.5–4.9% | 2.4–5.3% |
+| N/A | [Poll Average](average.html) | 3.7% | 3.2–4.5% | 3.1–4.7% | 3.0–4.9% | 2.8–5.3% |
+| [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 3.4% | 3.1–3.8% | 3.0–3.9% | 2.9–4.0% | 2.7–4.2% |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 2.9% | 2.6–3.2% | 2.5–3.3% | 2.5–3.4% | 2.3–3.6% |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 4.1% | 3.5–4.7% | 3.4–4.9% | 3.2–5.1% | 3.0–5.4% |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 2.0% | 1.7–2.3% | 1.7–2.4% | 1.6–2.5% | 1.5–2.6% |
@@ -90,9 +91,9 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 3% | 100% |  |
-| 2.5–3.5% | 52% | 97% | Median |
-| 3.5–4.5% | 36% | 45% |  |
+| 1.5–2.5% | 0% | 100% |  |
+| 2.5–3.5% | 40% | 100% |  |
+| 3.5–4.5% | 51% | 60% | Median |
 | 4.5–5.5% | 9% | 9% |  |
 | 5.5–6.5% | 0.1% | 0.1% |  |
 | 6.5–7.5% | 0% | 0% |  |
@@ -107,6 +108,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 0 | 0 | 0 | 0 | 0 |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 0 | 0 | 0 | 0 | 0 |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 0 | 0 | 0 | 0 | 0 |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 0 | 0 | 0 | 0 | 0 |
