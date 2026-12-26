@@ -10,8 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 15.6% | 12.8–17.6% | 12.4–17.9% | 12.1–18.1% | 11.6–18.5% |
+| N/A | [Poll Average](average.html) | 16.5% | 14.1–17.7% | 13.6–17.9% | 13.1–18.2% | 12.4–18.6% |
 | [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 17.1% | 16.4–17.9% | 16.2–18.1% | 16.0–18.3% | 15.7–18.6% |
+| [21 November 2026](2026-11-21-Maskína.html) | Maskína <br> Vísir | 15.1% | 13.6–16.9% | 13.1–17.4% | 12.8–17.8% | 12.1–18.7% |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 17.2% | 16.5–17.9% | 16.4–18.1% | 16.2–18.3% | 15.9–18.6% |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 13.4% | 12.4–14.5% | 12.1–14.8% | 11.9–15.1% | 11.4–15.6% |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 15.0% | 14.3–15.7% | 14.1–15.9% | 13.9–16.1% | 13.6–16.5% |
@@ -100,15 +101,15 @@ The following table shows the probability mass function per percentage block of 
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
-| 10.5–11.5% | 0.4% | 100% |  |
-| 11.5–12.5% | 6% | 99.6% |  |
-| 12.5–13.5% | 21% | 93% |  |
-| 13.5–14.5% | 18% | 72% |  |
-| 14.5–15.5% | 4% | 54% |  |
-| 15.5–16.5% | 8% | 50% | Median |
-| 16.5–17.5% | 30% | 42% |  |
-| 17.5–18.5% | 11% | 12% |  |
-| 18.5–19.5% | 0.4% | 0.4% |  |
+| 10.5–11.5% | 0.1% | 100% |  |
+| 11.5–12.5% | 0.7% | 99.9% |  |
+| 12.5–13.5% | 4% | 99.2% |  |
+| 13.5–14.5% | 11% | 95% |  |
+| 14.5–15.5% | 15% | 84% |  |
+| 15.5–16.5% | 20% | 69% |  |
+| 16.5–17.5% | 36% | 49% | Median |
+| 17.5–18.5% | 13% | 13% |  |
+| 18.5–19.5% | 0.6% | 0.7% |  |
 | 19.5–20.5% | 0% | 0% |  |
 
 
@@ -122,6 +123,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 1 | 1 | 1 | 1–2 |
 | [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 1 | 1 | 1 | 1 | 1–2 |
+| [21 November 2026](2026-11-21-Maskína.html) | Maskína <br> Vísir | 1 | 1 | 1 | 1 | 1 |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 1 | 1 | 1 | 1 | 1 |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 1 | 1 | 1 | 1 | 1 |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 1 | 1 | 1 | 1 | 1 |
@@ -202,8 +204,8 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 99.4% | 100% | Median |
-| 2 | 0.6% | 0.6% |  |
+| 1 | 99.2% | 100% | Median |
+| 2 | 0.8% | 0.8% |  |
 | 3 | 0% | 0% |  |
 
 

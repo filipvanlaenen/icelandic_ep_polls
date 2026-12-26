@@ -10,8 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 2.6% | 2.0–3.7% | 1.9–3.9% | 1.9–4.1% | 1.7–4.4% |
+| N/A | [Poll Average](average.html) | 2.5% | 2.0–3.7% | 1.9–4.0% | 1.9–4.3% | 1.7–4.8% |
 | [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 2.2% | 1.9–2.5% | 1.9–2.6% | 1.8–2.7% | 1.7–2.9% |
+| [21 November 2026](2026-11-21-Maskína.html) | Maskína <br> Vísir | 3.1% | 2.4–4.0% | 2.2–4.3% | 2.1–4.5% | 1.8–5.0% |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 2.3% | 2.0–2.6% | 2.0–2.7% | 1.9–2.7% | 1.8–2.9% |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 3.3% | 2.8–3.9% | 2.7–4.1% | 2.6–4.2% | 2.3–4.5% |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 3.0% | 2.7–3.4% | 2.6–3.5% | 2.5–3.6% | 2.4–3.7% |
@@ -90,11 +91,11 @@ The following table shows the probability mass function per percentage block of 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 47% | 100% |  |
-| 2.5–3.5% | 38% | 53% | Median |
-| 3.5–4.5% | 15% | 15% |  |
-| 4.5–5.5% | 0.2% | 0.2% |  |
+| 0.5–1.5% | 0.1% | 100% |  |
+| 1.5–2.5% | 54% | 99.9% | Median |
+| 2.5–3.5% | 33% | 46% |  |
+| 3.5–4.5% | 12% | 13% |  |
+| 4.5–5.5% | 1.1% | 1.1% |  |
 | 5.5–6.5% | 0% | 0% |  |
 
 
@@ -108,6 +109,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
 | [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 0 | 0 | 0 | 0 | 0 |
+| [21 November 2026](2026-11-21-Maskína.html) | Maskína <br> Vísir | 0 | 0 | 0 | 0 | 0 |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 0 | 0 | 0 | 0 | 0 |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 0 | 0 | 0 | 0 | 0 |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 0 | 0 | 0 | 0 | 0 |
