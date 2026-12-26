@@ -6,6 +6,7 @@ The table below lists all polls registered and analyzed so far.
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 | [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 4–5% <br> 0 | 2–3% <br> 0 | 4–5% <br> 0 | 27–29% <br> 2–3 | 6–7% <br> 0 | 8–10% <br> 0–1 | 23–26% <br> 2 | 16–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–4% <br> 0 |
+| [21 November 2026](2026-11-21-Maskína.html) | Maskína <br> Vísir | 4–7% <br> 0 | 2–5% <br> 0 | 3–6% <br> 0 | 25–31% <br> 2–3 | 7–11% <br> 0–1 | 7–11% <br> 0–1 | 19–25% <br> 2 | 13–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–6% <br> 0 |
 | [29 September–1 November 2026](2026-11-01-Gallup.html) | Gallup <br> RÚV | 3–4% <br> 0 | 2–3% <br> 0 | 3–4% <br> 0 | 28–30% <br> 2–3 | 5–7% <br> 0 | 9–11% <br> 0–1 | 24–26% <br> 2 | 16–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 0 |
 | [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 4–6% <br> 0 | 3–4% <br> 0 | 4–6% <br> 0 | 27–31% <br> 2–3 | 7–9% <br> 0 | 10–13% <br> 1 | 20–24% <br> 2 | 12–15% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–5% <br> 0 |
 | [1–28 September 2026](2026-09-28-Gallup.html) | Gallup <br> RÚV | 3–4% <br> 0 | 2–4% <br> 0 | 3–5% <br> 0 | 29–32% <br> 2–3 | 5–7% <br> 0 | 10–12% <br> 0–1 | 23–26% <br> 2 | 14–16% <br> 1 | N/A <br> N/A | N/A <br> N/A | 2% <br> 0 |
