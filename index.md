@@ -5,9 +5,9 @@ The table below lists the most recent polls (less than 90 days old) registered a
 | Period     | Polling firm/Commissioner(s) | V | P | F | S | B | C | D | M | Y | L | J |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | [Poll Average](average.html) | 4–6% <br> 0 | 2–4% <br> 0 | 4–6% <br> 0 | 27–30% <br> 2–3 | 6–9% <br> 0 | 8–13% <br> 0–1 | 20–26% <br> 2 | 12–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–5% <br> 0 |
+| N/A | [Poll Average](average.html) | 4–6% <br> 0 | 2–4% <br> 0 | 4–6% <br> 0 | 25–30% <br> 2–3 | 6–10% <br> 0–1 | 8–11% <br> 0–1 | 20–26% <br> 2 | 13–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–6% <br> 0 |
 | [2–30 November 2026](2026-11-30-Gallup.html) | Gallup <br> RÚV | 4–5% <br> 0 | 2–3% <br> 0 | 4–5% <br> 0 | 27–29% <br> 2–3 | 6–7% <br> 0 | 8–10% <br> 0–1 | 23–26% <br> 2 | 16–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–4% <br> 0 |
-| [18 September–7 October 2026](2026-10-07-Maskína.html) | Maskína <br> Vísir | 4–6% <br> 0 | 3–4% <br> 0 | 4–6% <br> 0 | 27–31% <br> 2–3 | 7–9% <br> 0 | 10–13% <br> 1 | 20–24% <br> 2 | 12–15% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–5% <br> 0 |
+| [21 November 2026](2026-11-21-Maskína.html) | Maskína <br> Vísir | 4–7% <br> 0 | 2–5% <br> 0 | 3–6% <br> 0 | 25–31% <br> 2–3 | 7–11% <br> 0–1 | 7–11% <br> 0–1 | 19–25% <br> 2 | 13–18% <br> 1 | N/A <br> N/A | N/A <br> N/A | 3–6% <br> 0 |
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
